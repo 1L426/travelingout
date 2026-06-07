@@ -1,0 +1,382 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   TravelingOut — 编辑式设计系统
+   设计语言：Editorial Travel Magazine
+   字体：Italiana (display) + Noto Serif SC (中文衬线) + Asap (sans)
+   ============================================================ */
+
+:root {
+  /* ============ 60-30-10 表面色 ============ */
+  --surface: oklch(98.5% 0.004 95);          /* 米色纸感 */
+  --surface-2: oklch(96% 0.006 95);
+  --surface-3: oklch(93% 0.008 95);
+  --surface-elevated: oklch(100% 0.002 95);
+
+  /* ============ 文本梯度 ============ */
+  --ink: oklch(28% 0.015 200);
+  --ink-2: oklch(45% 0.012 200);
+  --ink-3: oklch(62% 0.008 200);
+  --ink-4: oklch(78% 0.005 200);
+  --rule: oklch(90% 0.008 95);
+  --rule-strong: oklch(82% 0.010 95);
+
+  /* ============ 强调（莫奈调） ============ */
+  --sage: oklch(72% 0.06 145);
+  --sage-deep: oklch(50% 0.07 145);
+  --clay: oklch(68% 0.10 50);
+  --sky-ink: oklch(58% 0.05 230);
+  --plum: oklch(72% 0.08 320);
+
+  /* ============ 间距尺度（4pt） ============ */
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+  --space-4xl: 96px;
+  --space-5xl: 144px;
+
+  /* ============ 圆角 ============ */
+  --r-xs: 4px;
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 20px;
+
+  /* ============ 缓动 ============ */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-fast: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ============ 阴影（极简） ============ */
+  --elev-1: 0 1px 2px oklch(28% 0.015 200 / 0.04);
+  --elev-2: 0 8px 24px oklch(28% 0.015 200 / 0.06);
+  --elev-3: 0 24px 48px oklch(28% 0.015 200 / 0.10);
+}
+
+/* ============ 全局 reset ============ */
+html {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  font-feature-settings: 'cv11', 'ss01';
+}
+
+body {
+  font-family: 'Asap', 'PingFang SC', 'Microsoft YaHei', -apple-system, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--surface);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: -0.005em;
+  overscroll-behavior: none;
+}
+
+* {
+  -webkit-touch-callout: none;
+  user-select: none;
+}
+
+input, textarea, [contenteditable] {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+::selection {
+  background: oklch(72% 0.06 145 / 0.25);
+  color: var(--ink);
+}
+
+/* ============ 编辑式排版组件 ============ */
+@layer components {
+
+  /* —— 编辑式 Display 标题 —— */
+  .ed-display {
+    font-family: 'Italiana', 'Noto Serif SC', serif;
+    font-weight: 400;
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+
+  .ed-serif {
+    font-family: 'Noto Serif SC', 'Italiana', Georgia, serif;
+    font-weight: 500;
+    color: var(--ink);
+  }
+
+  /* —— 章节序号 N°01 风格 —— */
+  .ed-numeral {
+    font-family: 'Italiana', serif;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    font-size: 11px;
+  }
+
+  /* —— 章节标题分隔（横线） —— */
+  .ed-rule {
+    height: 1px;
+    background: var(--rule);
+    border: none;
+  }
+
+  .ed-rule-strong {
+    height: 1px;
+    background: var(--ink);
+    border: none;
+  }
+
+  /* —— Eyebrow 小标签 —— */
+  .ed-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Asap', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+
+  .ed-eyebrow::before {
+    content: '';
+    width: 24px;
+    height: 1px;
+    background: var(--ink-3);
+    display: inline-block;
+  }
+
+  /* —— Pull Quote 引文 —— */
+  .ed-quote {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 18px;
+    line-height: 1.6;
+    font-style: italic;
+    color: var(--ink-2);
+    border: none;
+    padding: 0;
+  }
+
+  /* —— 编辑式按钮 —— */
+  .ed-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 28px;
+    font-family: 'Asap', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    border-radius: 0;
+    transition: all 220ms var(--ease-out);
+    cursor: pointer;
+    border: 1px solid transparent;
+  }
+
+  .ed-btn-primary {
+    background: var(--ink);
+    color: var(--surface);
+  }
+  .ed-btn-primary:hover {
+    background: var(--sage-deep);
+  }
+
+  .ed-btn-outline {
+    background: transparent;
+    color: var(--ink);
+    border-color: var(--ink);
+  }
+  .ed-btn-outline:hover {
+    background: var(--ink);
+    color: var(--surface);
+  }
+
+  .ed-btn-ghost {
+    background: transparent;
+    color: var(--ink-2);
+    padding: 8px 0;
+    border-bottom: 1px solid var(--ink-2);
+  }
+  .ed-btn-ghost:hover {
+    color: var(--ink);
+    border-color: var(--ink);
+  }
+
+  /* —— 编辑式输入 —— */
+  .ed-input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--rule);
+    padding: 12px 0;
+    font-family: 'Asap', 'PingFang SC', sans-serif;
+    font-size: 15px;
+    color: var(--ink);
+    transition: border-color 180ms var(--ease-out);
+    border-radius: 0;
+  }
+  .ed-input:focus {
+    outline: none;
+    border-bottom-color: var(--ink);
+  }
+  .ed-input::placeholder {
+    color: var(--ink-4);
+  }
+
+  /* —— 表单标签 —— */
+  .ed-label {
+    display: block;
+    font-family: 'Asap', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    margin-bottom: 8px;
+  }
+
+  /* —— 纯净卡片（不要圆角、不要阴影，仅细线分隔） —— */
+  .ed-card {
+    background: var(--surface-elevated);
+    border: 1px solid var(--rule);
+    border-radius: 0;
+  }
+
+  .ed-card-soft {
+    background: var(--surface-2);
+    border-radius: var(--r-sm);
+  }
+
+  /* —— Tab 段控 —— */
+  .ed-tab {
+    font-family: 'Asap', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    color: var(--ink-3);
+    padding: 12px 20px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    transition: color 220ms var(--ease-out);
+  }
+  .ed-tab:hover {
+    color: var(--ink);
+  }
+  .ed-tab--active {
+    color: var(--ink);
+  }
+  .ed-tab--active::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    height: 2px;
+    background: var(--ink);
+  }
+
+  /* —— 滚动条 —— */
+  .ed-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: var(--ink-4) transparent;
+  }
+  .ed-scroll::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+  .ed-scroll::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .ed-scroll::-webkit-scrollbar-thumb {
+    background: var(--ink-4);
+    border-radius: 99px;
+  }
+
+  /* —— 横向 snap 滚动 —— */
+  .ed-hsnap {
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+  }
+  .ed-hsnap > * {
+    scroll-snap-align: start;
+  }
+}
+
+@layer utilities {
+  .ed-grid-asym {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 24px;
+  }
+
+  .ed-container {
+    width: 100%;
+    max-width: 1480px;
+    margin: 0 auto;
+    padding-left: clamp(20px, 5vw, 80px);
+    padding-right: clamp(20px, 5vw, 80px);
+  }
+
+  .ed-container-narrow {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding-left: clamp(20px, 5vw, 80px);
+    padding-right: clamp(20px, 5vw, 80px);
+  }
+
+  /* 隐藏滚动条（仍可滚动） */
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+}
+
+/* ============ 动画 ============ */
+@keyframes ed-fade-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes ed-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes ed-rule-draw {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+.ed-anim-fade-up {
+  animation: ed-fade-up 600ms var(--ease-out) both;
+}
+.ed-anim-fade {
+  animation: ed-fade 480ms var(--ease-out) both;
+}
+.ed-anim-rule {
+  transform-origin: left center;
+  animation: ed-rule-draw 800ms var(--ease-out) 200ms both;
+}
+
+/* ============ 焦点可见性 ============ */
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+}
+
+/* ============ 安全区域 ============ */
+@supports (padding-bottom: env(safe-area-inset-bottom)) {
+  .safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+  .safe-top { padding-top: env(safe-area-inset-top); }
+}

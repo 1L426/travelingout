@@ -1,0 +1,279 @@
+{
+  "北京市": {
+    "file": "provinces/北京市.json",
+    "center": [
+      116.405285,
+      39.904989
+    ],
+    "adcode": 110000
+  },
+  "天津市": {
+    "file": "provinces/天津市.json",
+    "center": [
+      117.190182,
+      39.125596
+    ],
+    "adcode": 120000
+  },
+  "河北省": {
+    "file": "provinces/河北省.json",
+    "center": [
+      114.502461,
+      38.045474
+    ],
+    "adcode": 130000
+  },
+  "山西省": {
+    "file": "provinces/山西省.json",
+    "center": [
+      112.549248,
+      37.857014
+    ],
+    "adcode": 140000
+  },
+  "内蒙古自治区": {
+    "file": "provinces/内蒙古自治区.json",
+    "center": [
+      111.670801,
+      40.818311
+    ],
+    "adcode": 150000
+  },
+  "辽宁省": {
+    "file": "provinces/辽宁省.json",
+    "center": [
+      123.429096,
+      41.796767
+    ],
+    "adcode": 210000
+  },
+  "吉林省": {
+    "file": "provinces/吉林省.json",
+    "center": [
+      125.3245,
+      43.886841
+    ],
+    "adcode": 220000
+  },
+  "黑龙江省": {
+    "file": "provinces/黑龙江省.json",
+    "center": [
+      126.642464,
+      45.756967
+    ],
+    "adcode": 230000
+  },
+  "上海市": {
+    "file": "provinces/上海市.json",
+    "center": [
+      121.472644,
+      31.231706
+    ],
+    "adcode": 310000
+  },
+  "江苏省": {
+    "file": "provinces/江苏省.json",
+    "center": [
+      118.767413,
+      32.041544
+    ],
+    "adcode": 320000
+  },
+  "浙江省": {
+    "file": "provinces/浙江省.json",
+    "center": [
+      120.153576,
+      30.287459
+    ],
+    "adcode": 330000
+  },
+  "安徽省": {
+    "file": "provinces/安徽省.json",
+    "center": [
+      117.283042,
+      31.86119
+    ],
+    "adcode": 340000
+  },
+  "福建省": {
+    "file": "provinces/福建省.json",
+    "center": [
+      119.306239,
+      26.075302
+    ],
+    "adcode": 350000
+  },
+  "江西省": {
+    "file": "provinces/江西省.json",
+    "center": [
+      115.892151,
+      28.676493
+    ],
+    "adcode": 360000
+  },
+  "山东省": {
+    "file": "provinces/山东省.json",
+    "center": [
+      117.000923,
+      36.675807
+    ],
+    "adcode": 370000
+  },
+  "河南省": {
+    "file": "provinces/河南省.json",
+    "center": [
+      113.665412,
+      34.757975
+    ],
+    "adcode": 410000
+  },
+  "湖北省": {
+    "file": "provinces/湖北省.json",
+    "center": [
+      114.298572,
+      30.584355
+    ],
+    "adcode": 420000
+  },
+  "湖南省": {
+    "file": "provinces/湖南省.json",
+    "center": [
+      112.982279,
+      28.19409
+    ],
+    "adcode": 430000
+  },
+  "广东省": {
+    "file": "provinces/广东省.json",
+    "center": [
+      113.280637,
+      23.125178
+    ],
+    "adcode": 440000
+  },
+  "广西壮族自治区": {
+    "file": "provinces/广西壮族自治区.json",
+    "center": [
+      108.320004,
+      22.82402
+    ],
+    "adcode": 450000
+  },
+  "海南省": {
+    "file": "provinces/海南省.json",
+    "center": [
+      110.33119,
+      20.031971
+    ],
+    "adcode": 460000
+  },
+  "重庆市": {
+    "file": "provinces/重庆市.json",
+    "center": [
+      106.504962,
+      29.533155
+    ],
+    "adcode": 500000
+  },
+  "四川省": {
+    "file": "provinces/四川省.json",
+    "center": [
+      104.065735,
+      30.659462
+    ],
+    "adcode": 510000
+  },
+  "贵州省": {
+    "file": "provinces/贵州省.json",
+    "center": [
+      106.713478,
+      26.578343
+    ],
+    "adcode": 520000
+  },
+  "云南省": {
+    "file": "provinces/云南省.json",
+    "center": [
+      102.712251,
+      25.040609
+    ],
+    "adcode": 530000
+  },
+  "西藏自治区": {
+    "file": "provinces/西藏自治区.json",
+    "center": [
+      91.132212,
+      29.660361
+    ],
+    "adcode": 540000
+  },
+  "陕西省": {
+    "file": "provinces/陕西省.json",
+    "center": [
+      108.948024,
+      34.263161
+    ],
+    "adcode": 610000
+  },
+  "甘肃省": {
+    "file": "provinces/甘肃省.json",
+    "center": [
+      103.823557,
+      36.058039
+    ],
+    "adcode": 620000
+  },
+  "青海省": {
+    "file": "provinces/青海省.json",
+    "center": [
+      101.778916,
+      36.623178
+    ],
+    "adcode": 630000
+  },
+  "宁夏回族自治区": {
+    "file": "provinces/宁夏回族自治区.json",
+    "center": [
+      106.278179,
+      38.46637
+    ],
+    "adcode": 640000
+  },
+  "新疆维吾尔自治区": {
+    "file": "provinces/新疆维吾尔自治区.json",
+    "center": [
+      87.617733,
+      43.792818
+    ],
+    "adcode": 650000
+  },
+  "台湾省": {
+    "file": "provinces/台湾省.json",
+    "center": [
+      121.509062,
+      25.044332
+    ],
+    "adcode": 710000
+  },
+  "香港特别行政区": {
+    "file": "provinces/香港特别行政区.json",
+    "center": [
+      114.173355,
+      22.320048
+    ],
+    "adcode": 810000
+  },
+  "澳门特别行政区": {
+    "file": "provinces/澳门特别行政区.json",
+    "center": [
+      113.54909,
+      22.198951
+    ],
+    "adcode": 820000
+  },
+  "": {
+    "file": "provinces/.json",
+    "center": null,
+    "adcode": "100000_JD"
+  }
+}

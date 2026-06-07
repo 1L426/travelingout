@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Temporary files
+__temp*
+*.tmp
+*.temp
+
+# Local/generated helper scripts
+scripts/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Test/report artifacts
+coverage/
+playwright-report/
+test-results/
+
+# Misc local launch files
+dev.log
+dev-server*.log
+start-project.bat
